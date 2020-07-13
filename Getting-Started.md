@@ -6,4 +6,6 @@ Let’s start with a simple example. In the following, we will show how Angora c
 used to solve the problem of electromagnetic scattering from a sphere illuminated by a plane
 wave. The geometry of the scattering problem is shown in Figure 1.1.
 
-![](https://github.com/VadimBackmanLab/AngoraFDTD/blob/master/doc/sph_sc.jpg)
+<p align="center">
+  <img src="https://github.com/VadimBackmanLab/AngoraFDTD/blob/master/doc/sph_sc.jpg">
+</p>
